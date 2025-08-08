@@ -1,0 +1,12 @@
+{
+  "name": "com.nikosassets.tilejoints",
+  "displayName": "NikosAssets.TileJoints",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "keywords": [],
+  "samples": [],
+  "author": {
+    "name": "Nikodem Grzonkowski"
+  },
+  "description": "This is an experimental package still in development!\nThe goal is to dynamically build and connect tiles together with joints and detecting tile islands\nwhen joints break and thus some tiles disconnect. This package also provides some helper classes for 3D joints."
+}
